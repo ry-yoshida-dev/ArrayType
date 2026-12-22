@@ -1,0 +1,53 @@
+"""NumPy array type aliases named by dtype."""
+
+from .fixed_width import (
+    Complex64Array,
+    Complex128Array,
+    Float16Array,
+    Float32Array,
+    Float64Array,
+    Int8Array,
+    Int16Array,
+    Int32Array,
+    Int64Array,
+    UInt8Array,
+    UInt16Array,
+    UInt32Array,
+    UInt64Array,
+)
+from .generic import (
+    BoolArray,
+    ComplexArray,
+    FloatArray,
+    IndexArray,
+    IntegerArray,
+    NumericArray,
+    SignedIntegerArray,
+    StringArray,
+    UnsignedIntegerArray,
+)
+
+__all__ = [
+    "BoolArray",
+    "Complex64Array",
+    "Complex128Array",
+    "ComplexArray",
+    "Float16Array",
+    "Float32Array",
+    "Float64Array",
+    "FloatArray",
+    "IndexArray",
+    "Int8Array",
+    "Int16Array",
+    "Int32Array",
+    "Int64Array",
+    "IntegerArray",
+    "NumericArray",
+    "SignedIntegerArray",
+    "StringArray",
+    "UInt8Array",
+    "UInt16Array",
+    "UInt32Array",
+    "UInt64Array",
+    "UnsignedIntegerArray",
+]
